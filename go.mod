@@ -7,7 +7,7 @@ require (
 	github.com/go-authn/saml v0.6.1
 	github.com/go-fleettools/fleettools v0.123.0
 	github.com/go-redfish/redfish v0.15.0
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/crypto v0.59.0
 )
